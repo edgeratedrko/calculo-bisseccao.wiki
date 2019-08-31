@@ -1,0 +1,1 @@
+O seguinte código é referente ao projeto das aulas de Cálculo Númerico, o qual é um método que retorna as raízes da função por meio de bissecção.
